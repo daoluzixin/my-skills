@@ -15,3 +15,10 @@ Thumbs.db
 # 日志与临时文件
 *.log
 *.tmp
+
+# Skill 平台元数据（安装/分发时生成，不入库）
+.catpaw-install-meta.json
+.catpaw-meta.json
+_meta.json
+skill.sig
+skill.manifest
