@@ -1,0 +1,16 @@
+README.md
+  h_291cae5a6297a6 3,5,9-12,15,20-22,24,28-30,32,36
+.gitignore
+  h_291cae5a6297a6 18-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "2.0.0",
+  "base_commit_sha": "0aaa92176c2c3376f0f0127b24bbfef01908d034",
+  "prompts": {},
+  "humans": {
+    "h_291cae5a6297a6": {
+      "author": "daoluzixin <182356120+daoluzixin@users.noreply.github.com>"
+    }
+  }
+}
