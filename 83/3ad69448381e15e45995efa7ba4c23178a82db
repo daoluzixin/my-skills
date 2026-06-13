@@ -1,0 +1,52 @@
+docx/LICENSE.txt
+  h_291cae5a6297a6 1-30
+README.md
+  h_291cae5a6297a6 3,7-8,11-15,17-32,34,36-40,42
+docx/scripts/__init__.py
+  h_291cae5a6297a6 1
+doc-generator/references/data-mrd-template.md
+  h_291cae5a6297a6 1-53
+doc-generator/references/data-tech-design-template.md
+  h_291cae5a6297a6 1-194
+docx/scripts/accept_changes.py
+  h_291cae5a6297a6 1-135
+all-net-search-read/SKILL.md
+  h_291cae5a6297a6 1-448
+all-net-search-read/.catpaw-install-meta.json
+  h_291cae5a6297a6 1-8
+doc-generator/references/doc-types.md
+  h_291cae5a6297a6 1-224
+doc-generator/scripts/doc_lifecycle.py
+  h_291cae5a6297a6 1-575
+.gitignore
+  h_291cae5a6297a6 1-17
+doc-generator/SKILL.md
+  h_291cae5a6297a6 1-134
+docx/SKILL.md
+  h_291cae5a6297a6 1-590
+docx/.catpaw-meta.json
+  h_291cae5a6297a6 1-4
+doc-generator/.catpaw-install-meta.json
+  h_291cae5a6297a6 1-8
+doc-generator/scripts/context_manager.py
+  h_291cae5a6297a6 1-69
+doc-generator/references/examples.md
+  h_291cae5a6297a6 1-173
+doc-generator/references/template-schema.md
+  h_291cae5a6297a6 1-131
+all-net-search-read/scripts/all_net_search_read.py
+  h_291cae5a6297a6 1-426
+all-net-search-read/config/default_config.json
+  h_291cae5a6297a6 1-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "2.0.0",
+  "base_commit_sha": "833ad69448381e15e45995efa7ba4c23178a82db",
+  "prompts": {},
+  "humans": {
+    "h_291cae5a6297a6": {
+      "author": "daoluzixin <182356120+daoluzixin@users.noreply.github.com>"
+    }
+  }
+}
