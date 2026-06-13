@@ -1,0 +1,14 @@
+claim-oss-issue/SKILL.md
+  h_b78a316c9f6996 44-49,155-187,189-197,208,214,219
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "2.0.0",
+  "base_commit_sha": "8d78f278231540a28c9697a46b0df2585033d644",
+  "prompts": {},
+  "humans": {
+    "h_b78a316c9f6996": {
+      "author": "fengyunhao <fengyunhao@meituan.com>"
+    }
+  }
+}
