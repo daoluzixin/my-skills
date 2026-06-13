@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat Helper"
+  short_description: "Operate WeChat and fetch official account content"
+  default_prompt: "Use $wechat-helper to operate the signed-in WeChat macOS app, especially Official Accounts: search accounts, open recent articles, hand off article URLs to agent-browser, and save the extracted content locally."
