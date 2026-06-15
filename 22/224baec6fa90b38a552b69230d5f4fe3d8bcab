@@ -1,0 +1,16 @@
+README.md
+  h_b78a316c9f6996 32-38
+python-language/SKILL.md
+  h_b78a316c9f6996 1-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:2.0.3",
+  "base_commit_sha": "22224baec6fa90b38a552b69230d5f4fe3d8bcab",
+  "prompts": {},
+  "humans": {
+    "h_b78a316c9f6996": {
+      "author": "fengyunhao <fengyunhao@meituan.com>"
+    }
+  }
+}
