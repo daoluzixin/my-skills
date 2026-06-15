@@ -29,6 +29,13 @@
 | [github-first](./github-first) | 处理 GitHub 链接时优先用 `gh` CLI 与 API。 |
 | [claim-oss-issue](./claim-oss-issue) | 开源 Issue 认领流程指南。 |
 
+## Python 工程规范
+
+| Skill | 说明 |
+|-------|------|
+| [python-language](./python-language) | Python 核心 idioms、类型注解、命名约定与 uv + ruff + pyright 工具链。 |
+| [python-testing](./python-testing) | pytest 参数化、pytest-mock、pytest-asyncio 异步测试规范。 |
+
 ## Skill 工具
 
 | Skill | 说明 |
